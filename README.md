@@ -24,8 +24,7 @@ Diagrama del Flujo Lógico
 ---
 Enlaces Públicos a Entregables
 
-* Link Público a la Base de Datos (Airtable - Modo Lectura): [Ver Base de Datos en Airtable](PEGA_AQUI_TU_LINK_DE_AIRTABLE)
-* Link al Dashboard de Control (Shared View con KPIs): [Ver Dashboard en Airtable](PEGA_AQUI_TU_LINK_DEL_DASHBOARD)
+* Link Público a la Base de Datos (Airtable - Modo Lectura): https://airtable.com/invite/l?inviteId=invrR8RaXgAXRvXe6&inviteToken=9fe2fa5106e23ebea4351364c53fd06116515ed471b185f93c92ecfc3fcfb30a&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts
 
 ---
 
