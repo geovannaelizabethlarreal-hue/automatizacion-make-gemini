@@ -27,6 +27,9 @@ Enlaces Públicos a Entregables
 * Link Público a la Base de Datos (Airtable - Modo Lectura): https://airtable.com/invite/l?inviteId=invrR8RaXgAXRvXe6&inviteToken=9fe2fa5106e23ebea4351364c53fd06116515ed471b185f93c92ecfc3fcfb30a&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts
 
 ---
+Gobernanza de Datos y Cumplimiento Normativo (GDPR / IA Act)
+
+Para garantizar la protección de datos y el cumplimiento de los marcos normativos vigentes (GDPR e IA Act), el sistema aplica un principio de minimización de datos, recolectando únicamente los campos de contacto y consulta estrictamente necesarios para procesar la atención al cliente. Adicionalmente, implementa un esquema Human-in-the-Loop (HITL) como punto de revisión humana obligatoria antes de emitir respuestas en escenarios de alta incertidumbre o fallo, protegiendo la reputación y la privacidad del usuario. Finalmente, se establece una política de retención limitada, donde las interacciones almacenadas en Airtable son auditadas periódicamente para su depuración.
 
 Archivos del Repositorio
 
